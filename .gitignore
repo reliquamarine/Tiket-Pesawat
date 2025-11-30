@@ -1,0 +1,52 @@
+# Build directories
+build/
+build-*/
+
+# Qt Creator files
+*.pro.user*
+CMakeLists.txt.user
+
+# IDE files
+.vscode/
+.idea/
+*.codeiumignore
+
+# Executables
+*.exe
+*.app
+*.dmg
+
+# Object files
+*.o
+*.obj
+
+# Database files (optional - uncomment if you want to exclude)
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# CMake build files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+
+# Qt generated files
+*.qm
+*.ts
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Autogen files
+*_autogen/
+*.autosave
